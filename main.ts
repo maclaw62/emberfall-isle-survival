@@ -2,6 +2,8 @@
 // Copies game/ and screenshots/ beside this file into the output folder and
 // writes dossier.json with the vendored make.fun library, so the grader sees
 // exactly the game and screenshots in this repository.
+// The game itself lives in game/ (index.html, styles.css, src/); this file
+// only stages it for grading and never rewrites the game's own files.
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -25,4 +27,4 @@ if (existsSync(join(here, 'screenshots'))) {
   cpSync(join(here, 'screenshots'), join(out, 'screenshots'), { recursive: true });
 }
 writeFileSync(join(out, 'dossier.json'), buildDossier(out, caps));
-console.log('Emberfall Isle: game, screenshots and dossier written.');
+console.log('Emberfall Isle: game, screenshots and dossier written to ' + out + '.');
