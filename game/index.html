@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Emberfall Isle — a survival game</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="stage">
+    <canvas id="game" width="960" height="640" aria-label="Emberfall Isle survival game"></canvas>
+    <div id="hud"></div>
+    <section id="overlay" class="overlay">
+      <h1>Emberfall Isle</h1>
+      <p>Gather by day. Build before dark. Keep the fire alive when the wolves come.</p>
+      <ul>
+        <li><b>WASD / arrows</b> move · <b>Shift</b> sprint</li>
+        <li><b>E or click</b> gather and fight · <b>Q</b> eat berries</li>
+        <li><b>1–4</b> craft · <b>F</b> feed a campfire with wood</li>
+      </ul>
+      <button id="start" type="button">Start surviving</button>
+    </section>
+  </main>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
